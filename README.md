@@ -12,9 +12,8 @@ class ViniciusCastro:
     curso       = "Análise e Desenvolvimento de Sistemas"
     escola      = "IFPE"
     localizacao = "Paulista, Pernambuco 🇧🇷"
-    foco        = ["Back-End", "Modelagem de Dados", "Arquitetura de Sistemas"]
-    metodologia = "Scrum"
-    objetivo    = "Atuar na área de TI"
+    foco        = ["Back-End", "Banco de Dados", "Front-End"]
+    atualmente = "Estudando e desenvolvendo projetos acadêmicos e pessoais"
 ```
 
 ---
@@ -71,7 +70,6 @@ class ViniciusCastro:
 
 ## 📬 Contato
 
-[![GitHub](https://img.shields.io/badge/GitHub-viniscastro-181717?style=for-the-badge&logo=github)](https://github.com/viniscastro)
+[![Portfolio](https://img.shields.io/badge/Portfólio-viniscastro.github.io-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://viniscastro.github.io/portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Vinícius_Castro-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/viniscastro)
 [![Email](https://img.shields.io/badge/Email-vinislad17%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vinislad17@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfólio-viniscastro.github.io-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://viniscastro.github.io/portfolio/)
