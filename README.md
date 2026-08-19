@@ -62,7 +62,7 @@ class ViniciusCastro:
 
 <div align="center">
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=viniscastro&theme=tokyonight&hide_border=true)
+![GitHub Streak](https://github-readme-streak-stats-eight.vercel.app/?user=viniscastro&theme=tokyonight&hide_border=true)
 
 </div>
 
